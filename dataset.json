@@ -1,0 +1,604 @@
+[
+    {
+        "description": "Classic black leather biker jacket with silver zippers.",
+        "object": "jacket",
+        "color": "black",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bright red cotton t-shirt with a crew neck.",
+        "object": "t-shirt",
+        "color": "red",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft beige woolen scarf with a striped pattern.",
+        "object": "scarf",
+        "color": "beige",
+        "material": "wool",
+        "pattern": "striped"
+    },
+    {
+        "description": "Elegant white lace bridal gown with floral embroidery.",
+        "object": "dress",
+        "color": "white",
+        "material": "lace",
+        "pattern": "floral"
+    },
+    {
+        "description": "Navy blue denim jeans with a slim fit design.",
+        "object": "jeans",
+        "color": "navy blue",
+        "material": "denim",
+        "pattern": "solid"
+    },
+    {
+        "description": "Vibrant yellow silk blouse with polka dot print.",
+        "object": "blouse",
+        "color": "yellow",
+        "material": "silk",
+        "pattern": "polka dot"
+    },
+    {
+        "description": "Gray cotton hoodie with a front kangaroo pocket.",
+        "object": "hoodie",
+        "color": "gray",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light pink chiffon maxi dress with floral print.",
+        "object": "dress",
+        "color": "light pink",
+        "material": "chiffon",
+        "pattern": "floral"
+    },
+    {
+        "description": "Olive green linen shorts with a relaxed fit.",
+        "object": "shorts",
+        "color": "olive green",
+        "material": "linen",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bold orange polyester windbreaker with reflective stripes.",
+        "object": "jacket",
+        "color": "orange",
+        "material": "polyester",
+        "pattern": "striped"
+    },
+    {
+        "description": "Cream wool cardigan with cable knit texture.",
+        "object": "cardigan",
+        "color": "cream",
+        "material": "wool",
+        "pattern": "textured"
+    },
+    {
+        "description": "Teal velvet blazer with a tailored fit.",
+        "object": "blazer",
+        "color": "teal",
+        "material": "velvet",
+        "pattern": "solid"
+    },
+    {
+        "description": "Rich burgundy suede ankle boots with lace-up front.",
+        "object": "boots",
+        "color": "burgundy",
+        "material": "suede",
+        "pattern": "solid"
+    },
+    {
+        "description": "Black and white striped cotton tank top.",
+        "object": "tank top",
+        "color": "black and white",
+        "material": "cotton",
+        "pattern": "striped"
+    },
+    {
+        "description": "Soft lavender silk pajama set with a button-up shirt.",
+        "object": "pajama set",
+        "color": "lavender",
+        "material": "silk",
+        "pattern": "solid"
+    },
+    {
+        "description": "Dark brown leather belt with a silver buckle.",
+        "object": "belt",
+        "color": "dark brown",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "White cotton sneakers with a minimalist design.",
+        "object": "sneakers",
+        "color": "white",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bright coral polyester swim shorts with tropical print.",
+        "object": "swim shorts",
+        "color": "coral",
+        "material": "polyester",
+        "pattern": "tropical"
+    },
+    {
+        "description": "Classic tan suede fedora with a black band.",
+        "object": "hat",
+        "color": "tan",
+        "material": "suede",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft gray cashmere sweater with a ribbed pattern.",
+        "object": "sweater",
+        "color": "gray",
+        "material": "cashmere",
+        "pattern": "ribbed"
+    },
+    {
+        "description": "White silk camisole with lace trim.",
+        "object": "camisole",
+        "color": "white",
+        "material": "silk",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light blue chambray shirt with button-down collar.",
+        "object": "shirt",
+        "color": "light blue",
+        "material": "chambray",
+        "pattern": "solid"
+    },
+    {
+        "description": "Black mesh athletic leggings with geometric prints.",
+        "object": "leggings",
+        "color": "black",
+        "material": "mesh",
+        "pattern": "geometric"
+    },
+    {
+        "description": "Bright green nylon raincoat with reflective piping.",
+        "object": "raincoat",
+        "color": "bright green",
+        "material": "nylon",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft beige suede loafers with tassel detail.",
+        "object": "loafers",
+        "color": "beige",
+        "material": "suede",
+        "pattern": "solid"
+    },
+    {
+        "description": "Navy blue cotton blazer with a subtle plaid pattern.",
+        "object": "blazer",
+        "color": "navy blue",
+        "material": "cotton",
+        "pattern": "plaid"
+    },
+    {
+        "description": "Bright red polyester evening clutch with sequins.",
+        "object": "clutch",
+        "color": "red",
+        "material": "polyester",
+        "pattern": "sequined"
+    },
+    {
+        "description": "Light gray wool fedora with a ribbon band.",
+        "object": "hat",
+        "color": "light gray",
+        "material": "wool",
+        "pattern": "solid"
+    },
+    {
+        "description": "Dark green silk tie with paisley pattern.",
+        "object": "tie",
+        "color": "dark green",
+        "material": "silk",
+        "pattern": "paisley"
+    },
+    {
+        "description": "White cotton socks with thin blue stripes.",
+        "object": "socks",
+        "color": "white",
+        "material": "cotton",
+        "pattern": "striped"
+    },
+    {
+        "description": "Deep purple velvet evening clutch with gold clasp.",
+        "object": "clutch",
+        "color": "deep purple",
+        "material": "velvet",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft pink cashmere scarf with fringe edges.",
+        "object": "scarf",
+        "color": "soft pink",
+        "material": "cashmere",
+        "pattern": "solid"
+    },
+    {
+        "description": "Black cotton baseball cap with embroidered logo.",
+        "object": "cap",
+        "color": "black",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light tan linen button-up shirt with a relaxed fit.",
+        "object": "shirt",
+        "color": "light tan",
+        "material": "linen",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bright blue polyester swimwear with abstract print.",
+        "object": "swimsuit",
+        "color": "bright blue",
+        "material": "polyester",
+        "pattern": "abstract"
+    },
+    {
+        "description": "Olive green cotton cargo pants with multiple pockets.",
+        "object": "pants",
+        "color": "olive green",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Classic white leather sneakers with red accents.",
+        "object": "sneakers",
+        "color": "white",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft cream silk robe with floral print.",
+        "object": "robe",
+        "color": "cream",
+        "material": "silk",
+        "pattern": "floral"
+    },
+    {
+        "description": "Bright orange polyester windbreaker with color-block design.",
+        "object": "windbreaker",
+        "color": "orange",
+        "material": "polyester",
+        "pattern": "color-block"
+    },
+    {
+        "description": "Dark brown leather ankle boots with buckle detail.",
+        "object": "boots",
+        "color": "dark brown",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light blue denim jacket with distressed details.",
+        "object": "jacket",
+        "color": "light blue",
+        "material": "denim",
+        "pattern": "distressed"
+    },
+    {
+        "description": "Soft gray cashmere beanie with ribbed texture.",
+        "object": "beanie",
+        "color": "gray",
+        "material": "cashmere",
+        "pattern": "ribbed"
+    },
+    {
+        "description": "White cotton sundress with delicate floral embroidery.",
+        "object": "dress",
+        "color": "white",
+        "material": "cotton",
+        "pattern": "floral"
+    },
+    {
+        "description": "Bright yellow polyester rain boots with polka dots.",
+        "object": "boots",
+        "color": "yellow",
+        "material": "polyester",
+        "pattern": "polka dot"
+    },
+    {
+        "description": "Classic black wool trench coat with belt.",
+        "object": "coat",
+        "color": "black",
+        "material": "wool",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft beige suede crossbody bag with tassel accents.",
+        "object": "bag",
+        "color": "beige",
+        "material": "suede",
+        "pattern": "solid"
+    },
+    {
+        "description": "Dark navy blue cotton polo shirt with button collar.",
+        "object": "polo shirt",
+        "color": "dark navy blue",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bright pink polyester party dress with sequined bodice.",
+        "object": "dress",
+        "color": "bright pink",
+        "material": "polyester",
+        "pattern": "sequined"
+    },
+    {
+        "description": "Light gray woolen gloves with cable knit pattern.",
+        "object": "gloves",
+        "color": "light gray",
+        "material": "wool",
+        "pattern": "cable knit"
+    },
+    {
+        "description": "Black leather wallet with embossed logo.",
+        "object": "wallet",
+        "color": "black",
+        "material": "leather",
+        "pattern": "embossed"
+    },
+    {
+        "description": "Soft cream cotton baby onesie with polka dot print.",
+        "object": "onesie",
+        "color": "cream",
+        "material": "cotton",
+        "pattern": "polka dot"
+    },
+    {
+        "description": "Dark green silk scarf with paisley design.",
+        "object": "scarf",
+        "color": "dark green",
+        "material": "silk",
+        "pattern": "paisley"
+    },
+    {
+        "description": "Bright orange cotton baseball cap with mesh back.",
+        "object": "cap",
+        "color": "orange",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light blue chambray skirt with button front.",
+        "object": "skirt",
+        "color": "light blue",
+        "material": "chambray",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft pink velvet crop top with ruched detailing.",
+        "object": "crop top",
+        "color": "soft pink",
+        "material": "velvet",
+        "pattern": "solid"
+    },
+    {
+        "description": "Classic black cotton leggings with high waist.",
+        "object": "leggings",
+        "color": "black",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light tan leather sandals with braided straps.",
+        "object": "sandals",
+        "color": "light tan",
+        "material": "leather",
+        "pattern": "braided"
+    },
+    {
+        "description": "Bright red polyester sports jacket with zip front.",
+        "object": "jacket",
+        "color": "bright red",
+        "material": "polyester",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft gray woolen poncho with fringe hem.",
+        "object": "poncho",
+        "color": "gray",
+        "material": "wool",
+        "pattern": "solid"
+    },
+    {
+        "description": "Dark brown leather messenger bag with buckle closure.",
+        "object": "bag",
+        "color": "dark brown",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "White cotton button-up shirt with pinstripe pattern.",
+        "object": "shirt",
+        "color": "white",
+        "material": "cotton",
+        "pattern": "pinstripe"
+    },
+    {
+        "description": "Bright blue nylon backpack with multiple compartments.",
+        "object": "backpack",
+        "color": "bright blue",
+        "material": "nylon",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft cream silk slip dress with lace trim.",
+        "object": "dress",
+        "color": "cream",
+        "material": "silk",
+        "pattern": "solid"
+    },
+    {
+        "description": "Classic black wool beret with a soft finish.",
+        "object": "beret",
+        "color": "black",
+        "material": "wool",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light pink cotton baby dress with floral applique.",
+        "object": "dress",
+        "color": "light pink",
+        "material": "cotton",
+        "pattern": "floral"
+    },
+    {
+        "description": "Dark gray polyester track pants with side stripes.",
+        "object": "track pants",
+        "color": "dark gray",
+        "material": "polyester",
+        "pattern": "striped"
+    },
+    {
+        "description": "Bright yellow nylon bucket hat with embroidered logo.",
+        "object": "hat",
+        "color": "yellow",
+        "material": "nylon",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft beige cotton crewneck sweatshirt with logo print.",
+        "object": "sweatshirt",
+        "color": "beige",
+        "material": "cotton",
+        "pattern": "printed"
+    },
+    {
+        "description": "Dark blue denim overalls with adjustable straps.",
+        "object": "overalls",
+        "color": "dark blue",
+        "material": "denim",
+        "pattern": "solid"
+    },
+    {
+        "description": "Classic white leather gloves with quilted stitching.",
+        "object": "gloves",
+        "color": "white",
+        "material": "leather",
+        "pattern": "quilted"
+    },
+    {
+        "description": "Bright red woolen mittens with snowflake pattern.",
+        "object": "mittens",
+        "color": "red",
+        "material": "wool",
+        "pattern": "snowflake"
+    },
+    {
+        "description": "Light gray cashmere turtleneck sweater with ribbed cuffs.",
+        "object": "sweater",
+        "color": "light gray",
+        "material": "cashmere",
+        "pattern": "ribbed"
+    },
+    {
+        "description": "Soft lavender silk headscarf with paisley print.",
+        "object": "headscarf",
+        "color": "lavender",
+        "material": "silk",
+        "pattern": "paisley"
+    },
+    {
+        "description": "Dark brown suede moccasins with fringe detail.",
+        "object": "moccasins",
+        "color": "dark brown",
+        "material": "suede",
+        "pattern": "solid"
+    },
+    {
+        "description": "White cotton baseball jersey with pinstripe pattern.",
+        "object": "jersey",
+        "color": "white",
+        "material": "cotton",
+        "pattern": "pinstripe"
+    },
+    {
+        "description": "Bright blue polyester windbreaker with reflective panels.",
+        "object": "windbreaker",
+        "color": "bright blue",
+        "material": "polyester",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft cream wool poncho with geometric patterns.",
+        "object": "poncho",
+        "color": "cream",
+        "material": "wool",
+        "pattern": "geometric"
+    },
+    {
+        "description": "Classic black leather ankle boots with pointed toe.",
+        "object": "boots",
+        "color": "black",
+        "material": "leather",
+        "pattern": "solid"
+    },
+    {
+        "description": "Light pink chiffon blouse with ruffled sleeves.",
+        "object": "blouse",
+        "color": "light pink",
+        "material": "chiffon",
+        "pattern": "solid"
+    },
+    {
+        "description": "Dark green cotton cargo shorts with buttoned pockets.",
+        "object": "shorts",
+        "color": "dark green",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "Bright orange polyester cycling jersey with mesh panels.",
+        "object": "jersey",
+        "color": "orange",
+        "material": "polyester",
+        "pattern": "solid"
+    },
+    {
+        "description": "Soft beige wool fedora with a braided band.",
+        "object": "hat",
+        "color": "beige",
+        "material": "wool",
+        "pattern": "solid"
+    },
+    {
+        "description": "Midnight blue silk evening gown with a sleek silhouette.",
+        "object": "dress",
+        "color": "midnight blue",
+        "material": "silk",
+        "pattern": "solid"
+    },
+    {
+        "description": "Black cotton pencil skirt with a high waist.",
+        "object": "skirt",
+        "color": "black",
+        "material": "cotton",
+        "pattern": "solid"
+    },
+    {
+        "description": "White linen summer dress with eyelet embroidery.",
+        "object": "dress",
+        "color": "white",
+        "material": "linen",
+        "pattern": "embroidered"
+    },
+    {
+        "description": "Bright red polyester tracksuit with zip-up jacket.",
+        "object": "tracksuit",
+        "color": "bright red",
+        "material": "polyester",
+        "pattern": "solid"
+    }
+]

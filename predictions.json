@@ -1,0 +1,1378 @@
+[
+    {
+        "description": "Classic black leather biker jacket with silver zippers.",
+        "true": {
+            "description": "Classic black leather biker jacket with silver zippers.",
+            "object": "jacket",
+            "color": "black",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "biker jacket",
+            "color": "black",
+            "material": "leather",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Bright red cotton t-shirt with a crew neck.",
+        "true": {
+            "description": "Bright red cotton t-shirt with a crew neck.",
+            "object": "t-shirt",
+            "color": "red",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "t-shirt",
+            "color": "bright red",
+            "material": "cotton",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Soft beige woolen scarf with a striped pattern.",
+        "true": {
+            "description": "Soft beige woolen scarf with a striped pattern.",
+            "object": "scarf",
+            "color": "beige",
+            "material": "wool",
+            "pattern": "striped"
+        },
+        "predicted": {
+            "object": "scarf",
+            "color": "beige",
+            "material": "woolen",
+            "pattern": "striped"
+        }
+    },
+    {
+        "description": "Elegant white lace bridal gown with floral embroidery.",
+        "true": {
+            "description": "Elegant white lace bridal gown with floral embroidery.",
+            "object": "dress",
+            "color": "white",
+            "material": "lace",
+            "pattern": "floral"
+        },
+        "predicted": {
+            "object": "bridal gown",
+            "color": "white",
+            "material": "lace",
+            "pattern": "floral embroidery"
+        }
+    },
+    {
+        "description": "Navy blue denim jeans with a slim fit design.",
+        "true": {
+            "description": "Navy blue denim jeans with a slim fit design.",
+            "object": "jeans",
+            "color": "navy blue",
+            "material": "denim",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "jeans",
+            "color": "navy blue",
+            "material": "denim",
+            "pattern": "slim fit"
+        }
+    },
+    {
+        "description": "Vibrant yellow silk blouse with polka dot print.",
+        "true": {
+            "description": "Vibrant yellow silk blouse with polka dot print.",
+            "object": "blouse",
+            "color": "yellow",
+            "material": "silk",
+            "pattern": "polka dot"
+        },
+        "predicted": {
+            "object": "blouse",
+            "color": "yellow",
+            "material": "silk",
+            "pattern": "polka dot"
+        }
+    },
+    {
+        "description": "Gray cotton hoodie with a front kangaroo pocket.",
+        "true": {
+            "description": "Gray cotton hoodie with a front kangaroo pocket.",
+            "object": "hoodie",
+            "color": "gray",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "hoodie",
+            "color": "gray",
+            "material": "cotton",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Light pink chiffon maxi dress with floral print.",
+        "true": {
+            "description": "Light pink chiffon maxi dress with floral print.",
+            "object": "dress",
+            "color": "light pink",
+            "material": "chiffon",
+            "pattern": "floral"
+        },
+        "predicted": {
+            "object": "maxi dress",
+            "color": "light pink",
+            "material": "chiffon",
+            "pattern": "floral print"
+        }
+    },
+    {
+        "description": "Olive green linen shorts with a relaxed fit.",
+        "true": {
+            "description": "Olive green linen shorts with a relaxed fit.",
+            "object": "shorts",
+            "color": "olive green",
+            "material": "linen",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "shorts",
+            "color": "olive green",
+            "material": "linen",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Bold orange polyester windbreaker with reflective stripes.",
+        "true": {
+            "description": "Bold orange polyester windbreaker with reflective stripes.",
+            "object": "jacket",
+            "color": "orange",
+            "material": "polyester",
+            "pattern": "striped"
+        },
+        "predicted": {
+            "object": "windbreaker",
+            "color": "orange",
+            "material": "polyester",
+            "pattern": "reflective stripes"
+        }
+    },
+    {
+        "description": "Cream wool cardigan with cable knit texture.",
+        "true": {
+            "description": "Cream wool cardigan with cable knit texture.",
+            "object": "cardigan",
+            "color": "cream",
+            "material": "wool",
+            "pattern": "textured"
+        },
+        "predicted": {
+            "object": "cardigan",
+            "color": "cream",
+            "material": "wool",
+            "pattern": "cable knit"
+        }
+    },
+    {
+        "description": "Teal velvet blazer with a tailored fit.",
+        "true": {
+            "description": "Teal velvet blazer with a tailored fit.",
+            "object": "blazer",
+            "color": "teal",
+            "material": "velvet",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "blazer",
+            "color": "teal",
+            "material": "velvet",
+            "pattern": "tailored fit"
+        }
+    },
+    {
+        "description": "Rich burgundy suede ankle boots with lace-up front.",
+        "true": {
+            "description": "Rich burgundy suede ankle boots with lace-up front.",
+            "object": "boots",
+            "color": "burgundy",
+            "material": "suede",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "ankle boots",
+            "color": "rich burgundy",
+            "material": "suede",
+            "pattern": "lace-up front"
+        }
+    },
+    {
+        "description": "Black and white striped cotton tank top.",
+        "true": {
+            "description": "Black and white striped cotton tank top.",
+            "object": "tank top",
+            "color": "black and white",
+            "material": "cotton",
+            "pattern": "striped"
+        },
+        "predicted": {
+            "object": "tank top",
+            "color": "black and white",
+            "material": "cotton",
+            "pattern": "striped"
+        }
+    },
+    {
+        "description": "Soft lavender silk pajama set with a button-up shirt.",
+        "true": {
+            "description": "Soft lavender silk pajama set with a button-up shirt.",
+            "object": "pajama set",
+            "color": "lavender",
+            "material": "silk",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "pajama set",
+            "color": "lavender",
+            "material": "silk",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Dark brown leather belt with a silver buckle.",
+        "true": {
+            "description": "Dark brown leather belt with a silver buckle.",
+            "object": "belt",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "belt",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": null
+        }
+    },
+    {
+        "description": "White cotton sneakers with a minimalist design.",
+        "true": {
+            "description": "White cotton sneakers with a minimalist design.",
+            "object": "sneakers",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "sneakers",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "minimalist design"
+        }
+    },
+    {
+        "description": "Bright coral polyester swim shorts with tropical print.",
+        "true": {
+            "description": "Bright coral polyester swim shorts with tropical print.",
+            "object": "swim shorts",
+            "color": "coral",
+            "material": "polyester",
+            "pattern": "tropical"
+        },
+        "predicted": {
+            "object": "swim shorts",
+            "color": "bright coral",
+            "material": "polyester",
+            "pattern": "tropical print"
+        }
+    },
+    {
+        "description": "Classic tan suede fedora with a black band.",
+        "true": {
+            "description": "Classic tan suede fedora with a black band.",
+            "object": "hat",
+            "color": "tan",
+            "material": "suede",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "fedora",
+            "color": "tan",
+            "material": "suede",
+            "pattern": "black band"
+        }
+    },
+    {
+        "description": "Soft gray cashmere sweater with a ribbed pattern.",
+        "true": {
+            "description": "Soft gray cashmere sweater with a ribbed pattern.",
+            "object": "sweater",
+            "color": "gray",
+            "material": "cashmere",
+            "pattern": "ribbed"
+        },
+        "predicted": {
+            "object": "sweater",
+            "color": "gray",
+            "material": "cashmere",
+            "pattern": "ribbed"
+        }
+    },
+    {
+        "description": "White silk camisole with lace trim.",
+        "true": {
+            "description": "White silk camisole with lace trim.",
+            "object": "camisole",
+            "color": "white",
+            "material": "silk",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "camisole",
+            "color": "white",
+            "material": "silk",
+            "pattern": "lace trim"
+        }
+    },
+    {
+        "description": "Light blue chambray shirt with button-down collar.",
+        "true": {
+            "description": "Light blue chambray shirt with button-down collar.",
+            "object": "shirt",
+            "color": "light blue",
+            "material": "chambray",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "shirt",
+            "color": "light blue",
+            "material": "chambray",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Black mesh athletic leggings with geometric prints.",
+        "true": {
+            "description": "Black mesh athletic leggings with geometric prints.",
+            "object": "leggings",
+            "color": "black",
+            "material": "mesh",
+            "pattern": "geometric"
+        },
+        "predicted": {
+            "object": "leggings",
+            "color": "black",
+            "material": "mesh",
+            "pattern": "geometric prints"
+        }
+    },
+    {
+        "description": "Bright green nylon raincoat with reflective piping.",
+        "true": {
+            "description": "Bright green nylon raincoat with reflective piping.",
+            "object": "raincoat",
+            "color": "bright green",
+            "material": "nylon",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "raincoat",
+            "color": "bright green",
+            "material": "nylon",
+            "pattern": "reflective piping"
+        }
+    },
+    {
+        "description": "Soft beige suede loafers with tassel detail.",
+        "true": {
+            "description": "Soft beige suede loafers with tassel detail.",
+            "object": "loafers",
+            "color": "beige",
+            "material": "suede",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "loafers",
+            "color": "beige",
+            "material": "suede",
+            "pattern": "tassel detail"
+        }
+    },
+    {
+        "description": "Navy blue cotton blazer with a subtle plaid pattern.",
+        "true": {
+            "description": "Navy blue cotton blazer with a subtle plaid pattern.",
+            "object": "blazer",
+            "color": "navy blue",
+            "material": "cotton",
+            "pattern": "plaid"
+        },
+        "predicted": {
+            "object": "blazer",
+            "color": "navy blue",
+            "material": "cotton",
+            "pattern": "subtle plaid"
+        }
+    },
+    {
+        "description": "Bright red polyester evening clutch with sequins.",
+        "true": {
+            "description": "Bright red polyester evening clutch with sequins.",
+            "object": "clutch",
+            "color": "red",
+            "material": "polyester",
+            "pattern": "sequined"
+        },
+        "predicted": {
+            "object": "evening clutch",
+            "color": "bright red",
+            "material": "polyester",
+            "pattern": "sequins"
+        }
+    },
+    {
+        "description": "Light gray wool fedora with a ribbon band.",
+        "true": {
+            "description": "Light gray wool fedora with a ribbon band.",
+            "object": "hat",
+            "color": "light gray",
+            "material": "wool",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "fedora",
+            "color": "light gray",
+            "material": "wool",
+            "pattern": "ribbon band"
+        }
+    },
+    {
+        "description": "Dark green silk tie with paisley pattern.",
+        "true": {
+            "description": "Dark green silk tie with paisley pattern.",
+            "object": "tie",
+            "color": "dark green",
+            "material": "silk",
+            "pattern": "paisley"
+        },
+        "predicted": {
+            "object": "tie",
+            "color": "dark green",
+            "material": "silk",
+            "pattern": "paisley"
+        }
+    },
+    {
+        "description": "White cotton socks with thin blue stripes.",
+        "true": {
+            "description": "White cotton socks with thin blue stripes.",
+            "object": "socks",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "striped"
+        },
+        "predicted": {
+            "object": "socks",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "thin blue stripes"
+        }
+    },
+    {
+        "description": "Deep purple velvet evening clutch with gold clasp.",
+        "true": {
+            "description": "Deep purple velvet evening clutch with gold clasp.",
+            "object": "clutch",
+            "color": "deep purple",
+            "material": "velvet",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "evening clutch",
+            "color": "deep purple",
+            "material": "velvet",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Soft pink cashmere scarf with fringe edges.",
+        "true": {
+            "description": "Soft pink cashmere scarf with fringe edges.",
+            "object": "scarf",
+            "color": "soft pink",
+            "material": "cashmere",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "scarf",
+            "color": "pink",
+            "material": "cashmere",
+            "pattern": "none"
+        }
+    },
+    {
+        "description": "Black cotton baseball cap with embroidered logo.",
+        "true": {
+            "description": "Black cotton baseball cap with embroidered logo.",
+            "object": "cap",
+            "color": "black",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "baseball cap",
+            "color": "black",
+            "material": "cotton",
+            "pattern": "embroidered logo"
+        }
+    },
+    {
+        "description": "Light tan linen button-up shirt with a relaxed fit.",
+        "true": {
+            "description": "Light tan linen button-up shirt with a relaxed fit.",
+            "object": "shirt",
+            "color": "light tan",
+            "material": "linen",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "shirt",
+            "color": "light tan",
+            "material": "linen",
+            "pattern": "button-up"
+        }
+    },
+    {
+        "description": "Bright blue polyester swimwear with abstract print.",
+        "true": {
+            "description": "Bright blue polyester swimwear with abstract print.",
+            "object": "swimsuit",
+            "color": "bright blue",
+            "material": "polyester",
+            "pattern": "abstract"
+        },
+        "predicted": {
+            "object": "swimwear",
+            "color": "bright blue",
+            "material": "polyester",
+            "pattern": "abstract print"
+        }
+    },
+    {
+        "description": "Olive green cotton cargo pants with multiple pockets.",
+        "true": {
+            "description": "Olive green cotton cargo pants with multiple pockets.",
+            "object": "pants",
+            "color": "olive green",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "cargo pants",
+            "color": "olive green",
+            "material": "cotton",
+            "pattern": "none"
+        }
+    },
+    {
+        "description": "Classic white leather sneakers with red accents.",
+        "true": {
+            "description": "Classic white leather sneakers with red accents.",
+            "object": "sneakers",
+            "color": "white",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "sneakers",
+            "color": "white with red accents",
+            "material": "leather",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Soft cream silk robe with floral print.",
+        "true": {
+            "description": "Soft cream silk robe with floral print.",
+            "object": "robe",
+            "color": "cream",
+            "material": "silk",
+            "pattern": "floral"
+        },
+        "predicted": {
+            "object": "robe",
+            "color": "cream",
+            "material": "silk",
+            "pattern": "floral print"
+        }
+    },
+    {
+        "description": "Bright orange polyester windbreaker with color-block design.",
+        "true": {
+            "description": "Bright orange polyester windbreaker with color-block design.",
+            "object": "windbreaker",
+            "color": "orange",
+            "material": "polyester",
+            "pattern": "color-block"
+        },
+        "predicted": {
+            "object": "windbreaker",
+            "color": "bright orange",
+            "material": "polyester",
+            "pattern": "color-block"
+        }
+    },
+    {
+        "description": "Dark brown leather ankle boots with buckle detail.",
+        "true": {
+            "description": "Dark brown leather ankle boots with buckle detail.",
+            "object": "boots",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "ankle boots",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Light blue denim jacket with distressed details.",
+        "true": {
+            "description": "Light blue denim jacket with distressed details.",
+            "object": "jacket",
+            "color": "light blue",
+            "material": "denim",
+            "pattern": "distressed"
+        },
+        "predicted": {
+            "object": "jacket",
+            "color": "light blue",
+            "material": "denim",
+            "pattern": "distressed"
+        }
+    },
+    {
+        "description": "Soft gray cashmere beanie with ribbed texture.",
+        "true": {
+            "description": "Soft gray cashmere beanie with ribbed texture.",
+            "object": "beanie",
+            "color": "gray",
+            "material": "cashmere",
+            "pattern": "ribbed"
+        },
+        "predicted": {
+            "object": "beanie",
+            "color": "gray",
+            "material": "cashmere",
+            "pattern": "ribbed texture"
+        }
+    },
+    {
+        "description": "White cotton sundress with delicate floral embroidery.",
+        "true": {
+            "description": "White cotton sundress with delicate floral embroidery.",
+            "object": "dress",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "floral"
+        },
+        "predicted": {
+            "object": "sundress",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "floral embroidery"
+        }
+    },
+    {
+        "description": "Bright yellow polyester rain boots with polka dots.",
+        "true": {
+            "description": "Bright yellow polyester rain boots with polka dots.",
+            "object": "boots",
+            "color": "yellow",
+            "material": "polyester",
+            "pattern": "polka dot"
+        },
+        "predicted": {
+            "object": "rain boots",
+            "color": "bright yellow",
+            "material": "polyester",
+            "pattern": "polka dots"
+        }
+    },
+    {
+        "description": "Classic black wool trench coat with belt.",
+        "true": {
+            "description": "Classic black wool trench coat with belt.",
+            "object": "coat",
+            "color": "black",
+            "material": "wool",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "trench coat",
+            "color": "black",
+            "material": "wool",
+            "pattern": "classic"
+        }
+    },
+    {
+        "description": "Soft beige suede crossbody bag with tassel accents.",
+        "true": {
+            "description": "Soft beige suede crossbody bag with tassel accents.",
+            "object": "bag",
+            "color": "beige",
+            "material": "suede",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "crossbody bag",
+            "color": "beige",
+            "material": "suede",
+            "pattern": "none"
+        }
+    },
+    {
+        "description": "Dark navy blue cotton polo shirt with button collar.",
+        "true": {
+            "description": "Dark navy blue cotton polo shirt with button collar.",
+            "object": "polo shirt",
+            "color": "dark navy blue",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "polo shirt",
+            "color": "dark navy blue",
+            "material": "cotton",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Bright pink polyester party dress with sequined bodice.",
+        "true": {
+            "description": "Bright pink polyester party dress with sequined bodice.",
+            "object": "dress",
+            "color": "bright pink",
+            "material": "polyester",
+            "pattern": "sequined"
+        },
+        "predicted": {
+            "object": "party dress",
+            "color": "bright pink",
+            "material": "polyester",
+            "pattern": "sequined bodice"
+        }
+    },
+    {
+        "description": "Light gray woolen gloves with cable knit pattern.",
+        "true": {
+            "description": "Light gray woolen gloves with cable knit pattern.",
+            "object": "gloves",
+            "color": "light gray",
+            "material": "wool",
+            "pattern": "cable knit"
+        },
+        "predicted": {
+            "object": "gloves",
+            "color": "light gray",
+            "material": "wool",
+            "pattern": "cable knit"
+        }
+    },
+    {
+        "description": "Black leather wallet with embossed logo.",
+        "true": {
+            "description": "Black leather wallet with embossed logo.",
+            "object": "wallet",
+            "color": "black",
+            "material": "leather",
+            "pattern": "embossed"
+        },
+        "predicted": {
+            "object": "wallet",
+            "color": "black",
+            "material": "leather",
+            "pattern": "embossed logo"
+        }
+    },
+    {
+        "description": "Soft cream cotton baby onesie with polka dot print.",
+        "true": {
+            "description": "Soft cream cotton baby onesie with polka dot print.",
+            "object": "onesie",
+            "color": "cream",
+            "material": "cotton",
+            "pattern": "polka dot"
+        },
+        "predicted": {
+            "object": "baby onesie",
+            "color": "cream",
+            "material": "cotton",
+            "pattern": "polka dot"
+        }
+    },
+    {
+        "description": "Dark green silk scarf with paisley design.",
+        "true": {
+            "description": "Dark green silk scarf with paisley design.",
+            "object": "scarf",
+            "color": "dark green",
+            "material": "silk",
+            "pattern": "paisley"
+        },
+        "predicted": {
+            "object": "scarf",
+            "color": "dark green",
+            "material": "silk",
+            "pattern": "paisley"
+        }
+    },
+    {
+        "description": "Bright orange cotton baseball cap with mesh back.",
+        "true": {
+            "description": "Bright orange cotton baseball cap with mesh back.",
+            "object": "cap",
+            "color": "orange",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "baseball cap",
+            "color": "bright orange",
+            "material": "cotton",
+            "pattern": "mesh back"
+        }
+    },
+    {
+        "description": "Light blue chambray skirt with button front.",
+        "true": {
+            "description": "Light blue chambray skirt with button front.",
+            "object": "skirt",
+            "color": "light blue",
+            "material": "chambray",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "skirt",
+            "color": "light blue",
+            "material": "chambray",
+            "pattern": "button front"
+        }
+    },
+    {
+        "description": "Soft pink velvet crop top with ruched detailing.",
+        "true": {
+            "description": "Soft pink velvet crop top with ruched detailing.",
+            "object": "crop top",
+            "color": "soft pink",
+            "material": "velvet",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "crop top",
+            "color": "pink",
+            "material": "velvet",
+            "pattern": "ruched detailing"
+        }
+    },
+    {
+        "description": "Classic black cotton leggings with high waist.",
+        "true": {
+            "description": "Classic black cotton leggings with high waist.",
+            "object": "leggings",
+            "color": "black",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "leggings",
+            "color": "black",
+            "material": "cotton",
+            "pattern": "none"
+        }
+    },
+    {
+        "description": "Light tan leather sandals with braided straps.",
+        "true": {
+            "description": "Light tan leather sandals with braided straps.",
+            "object": "sandals",
+            "color": "light tan",
+            "material": "leather",
+            "pattern": "braided"
+        },
+        "predicted": {
+            "object": "sandals",
+            "color": "light tan",
+            "material": "leather",
+            "pattern": "braided straps"
+        }
+    },
+    {
+        "description": "Bright red polyester sports jacket with zip front.",
+        "true": {
+            "description": "Bright red polyester sports jacket with zip front.",
+            "object": "jacket",
+            "color": "bright red",
+            "material": "polyester",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "sports jacket",
+            "color": "bright red",
+            "material": "polyester",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Soft gray woolen poncho with fringe hem.",
+        "true": {
+            "description": "Soft gray woolen poncho with fringe hem.",
+            "object": "poncho",
+            "color": "gray",
+            "material": "wool",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "poncho",
+            "color": "gray",
+            "material": "woolen",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Dark brown leather messenger bag with buckle closure.",
+        "true": {
+            "description": "Dark brown leather messenger bag with buckle closure.",
+            "object": "bag",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "messenger bag",
+            "color": "dark brown",
+            "material": "leather",
+            "pattern": null
+        }
+    },
+    {
+        "description": "White cotton button-up shirt with pinstripe pattern.",
+        "true": {
+            "description": "White cotton button-up shirt with pinstripe pattern.",
+            "object": "shirt",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "pinstripe"
+        },
+        "predicted": {
+            "object": "shirt",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "pinstripe"
+        }
+    },
+    {
+        "description": "Bright blue nylon backpack with multiple compartments.",
+        "true": {
+            "description": "Bright blue nylon backpack with multiple compartments.",
+            "object": "backpack",
+            "color": "bright blue",
+            "material": "nylon",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "backpack",
+            "color": "bright blue",
+            "material": "nylon",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Soft cream silk slip dress with lace trim.",
+        "true": {
+            "description": "Soft cream silk slip dress with lace trim.",
+            "object": "dress",
+            "color": "cream",
+            "material": "silk",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "slip dress",
+            "color": "cream",
+            "material": "silk",
+            "pattern": "lace trim"
+        }
+    },
+    {
+        "description": "Classic black wool beret with a soft finish.",
+        "true": {
+            "description": "Classic black wool beret with a soft finish.",
+            "object": "beret",
+            "color": "black",
+            "material": "wool",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "beret",
+            "color": "black",
+            "material": "wool",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Light pink cotton baby dress with floral applique.",
+        "true": {
+            "description": "Light pink cotton baby dress with floral applique.",
+            "object": "dress",
+            "color": "light pink",
+            "material": "cotton",
+            "pattern": "floral"
+        },
+        "predicted": {
+            "object": "baby dress",
+            "color": "light pink",
+            "material": "cotton",
+            "pattern": "floral applique"
+        }
+    },
+    {
+        "description": "Dark gray polyester track pants with side stripes.",
+        "true": {
+            "description": "Dark gray polyester track pants with side stripes.",
+            "object": "track pants",
+            "color": "dark gray",
+            "material": "polyester",
+            "pattern": "striped"
+        },
+        "predicted": {
+            "object": "track pants",
+            "color": "dark gray",
+            "material": "polyester",
+            "pattern": "side stripes"
+        }
+    },
+    {
+        "description": "Bright yellow nylon bucket hat with embroidered logo.",
+        "true": {
+            "description": "Bright yellow nylon bucket hat with embroidered logo.",
+            "object": "hat",
+            "color": "yellow",
+            "material": "nylon",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "bucket hat",
+            "color": "bright yellow",
+            "material": "nylon",
+            "pattern": "embroidered logo"
+        }
+    },
+    {
+        "description": "Soft beige cotton crewneck sweatshirt with logo print.",
+        "true": {
+            "description": "Soft beige cotton crewneck sweatshirt with logo print.",
+            "object": "sweatshirt",
+            "color": "beige",
+            "material": "cotton",
+            "pattern": "printed"
+        },
+        "predicted": {
+            "object": "crewneck sweatshirt",
+            "color": "beige",
+            "material": "cotton",
+            "pattern": "logo print"
+        }
+    },
+    {
+        "description": "Dark blue denim overalls with adjustable straps.",
+        "true": {
+            "description": "Dark blue denim overalls with adjustable straps.",
+            "object": "overalls",
+            "color": "dark blue",
+            "material": "denim",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "overalls",
+            "color": "dark blue",
+            "material": "denim",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Classic white leather gloves with quilted stitching.",
+        "true": {
+            "description": "Classic white leather gloves with quilted stitching.",
+            "object": "gloves",
+            "color": "white",
+            "material": "leather",
+            "pattern": "quilted"
+        },
+        "predicted": {
+            "object": "gloves",
+            "color": "white",
+            "material": "leather",
+            "pattern": "quilted stitching"
+        }
+    },
+    {
+        "description": "Bright red woolen mittens with snowflake pattern.",
+        "true": {
+            "description": "Bright red woolen mittens with snowflake pattern.",
+            "object": "mittens",
+            "color": "red",
+            "material": "wool",
+            "pattern": "snowflake"
+        },
+        "predicted": {
+            "object": "mittens",
+            "color": "bright red",
+            "material": "woolen",
+            "pattern": "snowflake"
+        }
+    },
+    {
+        "description": "Light gray cashmere turtleneck sweater with ribbed cuffs.",
+        "true": {
+            "description": "Light gray cashmere turtleneck sweater with ribbed cuffs.",
+            "object": "sweater",
+            "color": "light gray",
+            "material": "cashmere",
+            "pattern": "ribbed"
+        },
+        "predicted": {
+            "object": "turtleneck sweater",
+            "color": "light gray",
+            "material": "cashmere",
+            "pattern": "ribbed cuffs"
+        }
+    },
+    {
+        "description": "Soft lavender silk headscarf with paisley print.",
+        "true": {
+            "description": "Soft lavender silk headscarf with paisley print.",
+            "object": "headscarf",
+            "color": "lavender",
+            "material": "silk",
+            "pattern": "paisley"
+        },
+        "predicted": {
+            "object": "headscarf",
+            "color": "lavender",
+            "material": "silk",
+            "pattern": "paisley"
+        }
+    },
+    {
+        "description": "Dark brown suede moccasins with fringe detail.",
+        "true": {
+            "description": "Dark brown suede moccasins with fringe detail.",
+            "object": "moccasins",
+            "color": "dark brown",
+            "material": "suede",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "moccasins",
+            "color": "dark brown",
+            "material": "suede",
+            "pattern": "fringe detail"
+        }
+    },
+    {
+        "description": "White cotton baseball jersey with pinstripe pattern.",
+        "true": {
+            "description": "White cotton baseball jersey with pinstripe pattern.",
+            "object": "jersey",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "pinstripe"
+        },
+        "predicted": {
+            "object": "baseball jersey",
+            "color": "white",
+            "material": "cotton",
+            "pattern": "pinstripe"
+        }
+    },
+    {
+        "description": "Bright blue polyester windbreaker with reflective panels.",
+        "true": {
+            "description": "Bright blue polyester windbreaker with reflective panels.",
+            "object": "windbreaker",
+            "color": "bright blue",
+            "material": "polyester",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "windbreaker",
+            "color": "bright blue",
+            "material": "polyester",
+            "pattern": "reflective panels"
+        }
+    },
+    {
+        "description": "Soft cream wool poncho with geometric patterns.",
+        "true": {
+            "description": "Soft cream wool poncho with geometric patterns.",
+            "object": "poncho",
+            "color": "cream",
+            "material": "wool",
+            "pattern": "geometric"
+        },
+        "predicted": {
+            "object": "poncho",
+            "color": "cream",
+            "material": "wool",
+            "pattern": "geometric"
+        }
+    },
+    {
+        "description": "Classic black leather ankle boots with pointed toe.",
+        "true": {
+            "description": "Classic black leather ankle boots with pointed toe.",
+            "object": "boots",
+            "color": "black",
+            "material": "leather",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "ankle boots",
+            "color": "black",
+            "material": "leather",
+            "pattern": "classic"
+        }
+    },
+    {
+        "description": "Light pink chiffon blouse with ruffled sleeves.",
+        "true": {
+            "description": "Light pink chiffon blouse with ruffled sleeves.",
+            "object": "blouse",
+            "color": "light pink",
+            "material": "chiffon",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "blouse",
+            "color": "light pink",
+            "material": "chiffon",
+            "pattern": "ruffled sleeves"
+        }
+    },
+    {
+        "description": "Dark green cotton cargo shorts with buttoned pockets.",
+        "true": {
+            "description": "Dark green cotton cargo shorts with buttoned pockets.",
+            "object": "shorts",
+            "color": "dark green",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "cargo shorts",
+            "color": "dark green",
+            "material": "cotton",
+            "pattern": null
+        }
+    },
+    {
+        "description": "Bright orange polyester cycling jersey with mesh panels.",
+        "true": {
+            "description": "Bright orange polyester cycling jersey with mesh panels.",
+            "object": "jersey",
+            "color": "orange",
+            "material": "polyester",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "cycling jersey",
+            "color": "bright orange",
+            "material": "polyester",
+            "pattern": "mesh panels"
+        }
+    },
+    {
+        "description": "Soft beige wool fedora with a braided band.",
+        "true": {
+            "description": "Soft beige wool fedora with a braided band.",
+            "object": "hat",
+            "color": "beige",
+            "material": "wool",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "fedora",
+            "color": "beige",
+            "material": "wool",
+            "pattern": "braided band"
+        }
+    },
+    {
+        "description": "Midnight blue silk evening gown with a sleek silhouette.",
+        "true": {
+            "description": "Midnight blue silk evening gown with a sleek silhouette.",
+            "object": "dress",
+            "color": "midnight blue",
+            "material": "silk",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "evening gown",
+            "color": "midnight blue",
+            "material": "silk",
+            "pattern": "sleek silhouette"
+        }
+    },
+    {
+        "description": "Black cotton pencil skirt with a high waist.",
+        "true": {
+            "description": "Black cotton pencil skirt with a high waist.",
+            "object": "skirt",
+            "color": "black",
+            "material": "cotton",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "pencil skirt",
+            "color": "black",
+            "material": "cotton",
+            "pattern": null
+        }
+    },
+    {
+        "description": "White linen summer dress with eyelet embroidery.",
+        "true": {
+            "description": "White linen summer dress with eyelet embroidery.",
+            "object": "dress",
+            "color": "white",
+            "material": "linen",
+            "pattern": "embroidered"
+        },
+        "predicted": {
+            "object": "summer dress",
+            "color": "white",
+            "material": "linen",
+            "pattern": "eyelet embroidery"
+        }
+    },
+    {
+        "description": "Bright red polyester tracksuit with zip-up jacket.",
+        "true": {
+            "description": "Bright red polyester tracksuit with zip-up jacket.",
+            "object": "tracksuit",
+            "color": "bright red",
+            "material": "polyester",
+            "pattern": "solid"
+        },
+        "predicted": {
+            "object": "tracksuit",
+            "color": "bright red",
+            "material": "polyester",
+            "pattern": null
+        }
+    }
+]
